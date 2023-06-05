@@ -30,6 +30,35 @@
 ![expo final 3 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/9ef2010b-d4b0-41c7-b4f4-65db98b485a8)
 
 # BILL OF MATERIALS
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
+
+Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | Fabrication process if needed
+-- | -- | -- | -- | -- | --
+1 | base | foam sheet | 30x15x15 | 1 | cutting
+2 | pen mechanism stand | aluminum square pipe | 30x0.8x0.8 cm | 1 | drilling
+3 | clamp support | Nylon rods | 30X2X1 cm | 1 | Cutting
+4 | clamp outer mechanism | hollow nylon rods | 30X2X1 cm | 1 | Laser cutting
+5 | clamp gear | off the shelf (OTS) component |   | 1 | -
+6 | suction cup | off the shelf (OTS) component | 3 cm | 2 | -
+7 | display screen | off the shelf (OTS) component | 65*45cm | 1 | -
+8 | Micro servo motor - SG 90 | off the shelf (OTS) component | 5gm-cm 180 degrees | 1 | -
+9 | Micro controlller | off the shelf (OTS) component | Arduino Mega 2560 | 1 | -
+10 | Motor driver | off the shelf (OTS) component | Relay - double channel 5V | 2 | -
+11 | Jumper wires | off the shelf (OTS) component | M-M | 20 | -
+12 | Jumper wires | off the shelf (OTS) component | M-F | 20 | -
+13 | ball bearings | off the shelf (OTS) component |   | 1 | -
+14 | pen movemet arm | acrylic sheet | 20x30x20 cm | 1 | laser cutting
+15 | NEMA 17 stepper motor | off the shelf (OTS) component |   | 2 | -
+16 | servo motor MG995 | off the shelf (OTS) component |   | 1 | -
+17 | nuts and bolts | off the shelf(OTS)component |   |   | -
+18 | fevicol,fevikwick,fevibond | off the shelf(OTS)component |   |   | -
+19 | L-clamps | off the shelf(OTS)component |   |   | -
+
+<!--EndFragment-->
+</body>
+</html>
 
 # CIRCUIT DIAGRAM
 ### pen mechanism circuit
