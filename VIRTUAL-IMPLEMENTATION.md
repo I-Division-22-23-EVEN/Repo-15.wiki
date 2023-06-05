@@ -30,9 +30,6 @@
 ![expo final 3 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/9ef2010b-d4b0-41c7-b4f4-65db98b485a8)
 
 # BILL OF MATERIALS
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | Fabrication process if needed
 -- | -- | -- | -- | -- | --
@@ -65,8 +62,11 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ![pen c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/04f1a847-5248-435d-a27c-74a71f4177da)
 ### ball rotation circuit 
 ![ball c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/85611d07-bd5a-4b05-aa15-89329d11c95c)
+### interactive mechanism
+![jjjj (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/b2f23597-21e2-4248-8890-cba2edfe59a0)
+
 ## final circuit 
-![final c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/6f092485-1c31-425c-a11a-4f6436750183)
+
 
 
 
