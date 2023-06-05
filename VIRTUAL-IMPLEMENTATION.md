@@ -30,6 +30,9 @@
 ![expo final 3 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/9ef2010b-d4b0-41c7-b4f4-65db98b485a8)
 
 # BILL OF MATERIALS
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
 
 Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | Fabrication process if needed
 -- | -- | -- | -- | -- | --
@@ -66,7 +69,11 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ![jjjj (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/b2f23597-21e2-4248-8890-cba2edfe59a0)
 
 ## final circuit 
+![ppp (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/d435a25d-0fe3-42d7-920f-9b87ecb9b09f)
 
+# FLOWCHART
+
+# ADAPTOR AND MOTOR SIZING
 
 
 
