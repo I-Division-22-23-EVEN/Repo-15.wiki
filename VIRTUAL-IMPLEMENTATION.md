@@ -9,11 +9,8 @@
 # 3D MODELS
 ### COLOUR CHANGE MECHANISM
 ![EXPO part1 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/b9e7eab9-cf9a-4801-a1ed-d399e4112054)
-
 ![expo part 2 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/c18e61d0-b3a2-48bb-849b-554d2d6bb863)
-
 ![expo part 3 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/9d5dab1d-33b2-48c0-9e73-9750ec00747a)
-
 ![expo part 4 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/a0c5674e-13c0-43b6-abc1-7cead3c6862b)
 
 ![expo tulip (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/445fb315-f86b-44f6-a018-32b56332ddec)
@@ -33,5 +30,15 @@
 ![expo final 3 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/9ef2010b-d4b0-41c7-b4f4-65db98b485a8)
 
 # BILL OF MATERIALS
+
+# CIRCUIT DIAGRAM
+### pen mechanism circuit
+![pen c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/04f1a847-5248-435d-a27c-74a71f4177da)
+### ball rotation circuit 
+![ball c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/85611d07-bd5a-4b05-aa15-89329d11c95c)
+## final circuit 
+![final c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/6f092485-1c31-425c-a11a-4f6436750183)
+
+
 
 
