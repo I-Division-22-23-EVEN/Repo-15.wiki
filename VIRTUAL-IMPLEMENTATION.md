@@ -186,21 +186,27 @@ Battery Sizing
 Sl No | Component | Quantity | Operating Voltage | Operating Current of each Component | Total Current
 -- | -- | -- | -- | -- | --
 1 | Micro servo motor - SG 90 | 2 | 5V | 270mA | 540mA
-2 | 28byj-48 Stepper MOTOR | 1 | 5V | 300mA | 300mA
+2 | 28byj-48 Stepper MOTOR | 1 | 5V | 200mA | 300mA
 3 | NEMA 17 stepper motor | 1 | 12V | 300mA | 300mA
 
 <!--EndFragment-->
 </body>
 </html>
 
-Total current consumption =  1140mA =  1.14A
+Total current consumption by 5V adapter =  740mA = 0.74A
 
 Factor of safety = 1.2.
 
-Total current consumption(with factor of safety)= 1.368A
+Total current consumption(with factor of safety)= 0.888A
 
-Therefore we require an adapter of 5V, 1 A specification .
-and 12V ,2 A
+for 5V=1A adapter required
+
+
+Total current consumption by 5V adapter = 300mA= 0.3A
+
+Total current consumption(with factor of safety)= 0.36A
+
+Therefore we require an adapter of 12V, 1 A specification 
 
 
 
