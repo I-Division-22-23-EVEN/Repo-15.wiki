@@ -18,6 +18,8 @@
 ### BASE
 
 ### CLAMP
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131155283/1c9db9b2-afe5-4fb0-a8b6-23cb48b69572)
+
 
 ### BALL ROTATION MECHANISM
 ![fd (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/3c37610f-0c33-4d97-915d-3a6293343877)
