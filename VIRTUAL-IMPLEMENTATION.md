@@ -18,8 +18,6 @@
 ### BASE
 
 ### CLAMP
-![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131155283/1c9db9b2-afe5-4fb0-a8b6-23cb48b69572)
-
 
 ### BALL ROTATION MECHANISM
 ![fd (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/3c37610f-0c33-4d97-915d-3a6293343877)
@@ -74,8 +72,13 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ![ppp (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/d435a25d-0fe3-42d7-920f-9b87ecb9b09f)
 
 # FLOWCHART
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/11272c7c-a183-4643-9a40-6c6846fa2184)
 
-# ADAPTOR AND MOTOR SIZING
+
+
+
+# ADAPTO
+R AND MOTOR SIZING
 mass=0.366 kg
 |------------|
 g=9.8 m/s^2 (in si unit)
