@@ -100,6 +100,57 @@ Battery Sizing
 Factor of safety=1.2
 
 
+## MOTOR 2 
+volume=11.3 cm^3
+mass=58.33 g
+g=9.8 m/s^2 (in si unit)
+coefficient of friction=0.4
+Force=0.343 N
+radius of mechanism=3.019 cm
+Torque=F*r*1.5 where F=force acting on the body r=radius
+Torque=0.0204(N m)=0.2226(kg cm)
+
+Hence we require a servo motor of 
+
+Battery Sizing
+|Sl.no| Component      | operating voltage | Operating current |
+|-----|----------------|-------------------|-------------------|
+|2   |   Servo motor   | 3-7.2V            |     650ma         |  
+
+
+## MOTOR 3
+volume=16.137 cm^3
+mass= 72.167g
+g=9.8 m/s^2 (in si unit)
+Force=0.7072 N
+radius of mechanism=9.5 cm
+Torque=F*r*1.5 where F=force acting on the body r=radius
+Torque=0.1(N m)=1.1065(kg cm)
+
+Hence we require a servo motor of 
+
+Battery Sizing
+|Sl.no| Component      | operating voltage | Operating current |
+|-----|----------------|-------------------|-------------------|
+|2    |   Servo motor  | 3-7.2V            |     650ma         |  
+
+## MOTOR 4
+volume=19.737 cm^3
+mass= 85.415g
+g=9.8 m/s^2 (in si unit)
+Force=0.8371 N
+radius of mechanism=13.64 cm
+Torque=F*r*1.5 where F=force acting on the body r=radius
+Torque=0.171(N m)=1.88(kg cm)
+
+Hence we require a servo motor of 
+
+Battery Sizing
+|Sl.no| Component      | operating voltage | Operating current |
+|-----|----------------|-------------------|-------------------|
+|1    |   Stepper motor| 12V               |     400ma         |  
+
+
 
 
 
