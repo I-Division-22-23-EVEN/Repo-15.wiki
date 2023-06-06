@@ -100,21 +100,22 @@ Motor 1
 mass=0.038716 kg
 g=9.8 m/s^2 (in si unit)
 coefficient of friction=0.85
-Force=0.3225N
+Force=0.018N
 radius of suction cup=1.5 cm
 radius of cylinder=1.5cm
-height of cylinder=3cm
+radius of inner cylinder=1.2
+height of cylinder=2cm
 Torque=F*r where F=force acting on the body r=radius of suction cup and radius of cylinder
-Torque=0.04837(Nm)=0.4837(kgcm)
+Torque=0.04837(Nm)=0.1396(kg-cm)
 
 Hence we require a stepper motor of rpm=
 
 
 Battery Sizing
-|Sl.no| Component      | Qty | operating voltage | Operating current | Total current |
-|-----|----------------|-----|-------------------|-------------------|---------------|
-|1    |   Stepper motor|1    | 12V                |     400ma        |    400ma      |
+|Sl.no| Component       | operating voltage | Operating current | Total current |
+|-----|----------------|-------------------|-------------------|---------------|
 
+|1| 28byj-48 Stepper MOTOR | 5V | 300mA | 600mA|
 Factor of safety=1.2
 
 
