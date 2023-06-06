@@ -86,7 +86,8 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ## Pen Movement System
 ![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/4470ed6b-be7a-4eca-a569-527d83ff55f2)
 ## Ball Rotation System
-![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/bd714168-96ef-421f-a4a1-8f8f67ab0d99)
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/da0d415c-34a3-48d0-98d6-56108256bdf7)
+
 ## FINAL
 ![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/a385a15b-a034-4a93-80a2-ef5149e0a6ff)
 
