@@ -100,7 +100,8 @@ Battery Sizing
 Factor of safety=1.2
 
 
-## MOTOR 2 
+|MOTOR 2|
+|-------| 
 volume=11.3 cm^3
 mass=58.33 g
 g=9.8 m/s^2 (in si unit)
@@ -118,7 +119,8 @@ Battery Sizing
 |2   |   Servo motor   | 3-7.2V            |     650ma         |  
 
 
-## MOTOR 3
+| MOTOR 3|
+|--------|
 volume=16.137 cm^3
 mass= 72.167g
 g=9.8 m/s^2 (in si unit)
@@ -134,7 +136,8 @@ Battery Sizing
 |-----|----------------|-------------------|-------------------|
 |2    |   Servo motor  | 3-7.2V            |     650ma         |  
 
-## MOTOR 4
+| MOTOR 4|
+|----------|
 volume=19.737 cm^3
 mass= 85.415g
 g=9.8 m/s^2 (in si unit)
@@ -150,6 +153,7 @@ Battery Sizing
 |-----|----------------|-------------------|-------------------|
 |1    |   Stepper motor| 12V               |     400ma         |  
 
+## ADAPTOR SIZING
 
 
 
