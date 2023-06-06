@@ -87,7 +87,8 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ## Ball Rotation System
 ![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/bd714168-96ef-421f-a4a1-8f8f67ab0d99)
 ## FINAL
-![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/0ac7ebfa-d9f5-4e61-ba2a-7eb987f9822a)
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/a385a15b-a034-4a93-80a2-ef5149e0a6ff)
+
 
 
 
