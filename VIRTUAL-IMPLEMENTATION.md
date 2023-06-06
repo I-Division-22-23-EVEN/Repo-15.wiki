@@ -49,7 +49,7 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 2 | pen mechanism stand | aluminum square pipe | 30x0.8x0.8 cm | 1 | drilling
 3 | clamp support | Nylon rods | 30X2X1 cm | 1 | Cutting
 4 | clamp outer mechanism | hollow nylon rods | 30X2X1 cm | 1 | Laser cutting
-5 | clamp gear | off the shelf (OTS) component |   | 1 | -
+5 | clamp gear | off the shelf (OTS) component | 25mm-7cm | 1 | -
 6 | suction cup | off the shelf (OTS) component | 3 cm | 2 | -
 7 | display screen | off the shelf (OTS) component | 65*45cm | 1 | -
 8 | Micro servo motor - SG 90 | off the shelf (OTS) component | 5gm-cm 180 degrees | 1 | -
