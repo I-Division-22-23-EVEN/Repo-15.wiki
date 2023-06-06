@@ -52,15 +52,14 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 5 | clamp gear | off the shelf (OTS) component | 25mm-7cm | 1 | -
 6 | suction cup | off the shelf (OTS) component | 3 cm | 2 | -
 7 | display screen | off the shelf (OTS) component | 65*45cm | 1 | -
-8 | Micro servo motor - SG 90 | off the shelf (OTS) component | 5gm-cm 180 degrees | 1 | -
+8 | Micro servo motor - SG 90 | off the shelf (OTS) component | 5gm-cm 180 degrees | 2 | -
 9 | Micro controller | off the shelf (OTS) component | Arduino Mega 2560 | 1 | -
 10 | Motor driver | off the shelf (OTS) component | Relay - double channel 5V | 2 | -
 11 | Jumper wires | off the shelf (OTS) component | M-M | 20 | -
 12 | Jumper wires | off the shelf (OTS) component | M-F | 20 | -
 13 | ball bearings | off the shelf (OTS) component | 31mm-20mm  | 1 | -
 14 | pen movement arm | acrylic sheet | 20x30x20 cm | 1 | laser cutting
-15 | NEMA 17 stepper motor | off the shelf (OTS) component |   | 2 | -
-16 | servo motor MG995 | off the shelf (OTS) component |   | 2 | -
+15 | 28byj-48 Stepper MOTOR | off the shelf (OTS) component |   | 2 | -
 17 | nuts and bolts | off the shelf(OTS)component |   |   | -
 18 |  fevicol , fevikwick, fevibond | off the shelf(OTS)component |   |   | -
 19 | L-clamps | off the shelf(OTS)component | 1cm-2cm  |   | -
