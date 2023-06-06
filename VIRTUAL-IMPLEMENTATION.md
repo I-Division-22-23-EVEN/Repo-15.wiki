@@ -179,13 +179,14 @@ Battery Sizing
 
 ## ADAPTOR SIZING
 
-Total current consumption =  mA =  A
+Total current consumption =  1140mA =  1.14A
 
 Factor of safety = 1.2.
 
-Total current consumption(with factor of safety)= A
+Total current consumption(with factor of safety)= 1.368A
 
 Therefore we require an adapter of 5V, 1 A specification .
+and 12V ,2 A
 
 
 
