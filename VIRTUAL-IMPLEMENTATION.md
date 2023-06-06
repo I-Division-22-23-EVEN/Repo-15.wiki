@@ -29,6 +29,9 @@
 ![fd (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/3c37610f-0c33-4d97-915d-3a6293343877)
 
 ### PEN MOVEMENT  
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/dad0a200-a2d3-4012-9443-44a5198152b9)
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/4803c7c1-05dc-4236-886a-0166068191cc)
+
 
 # FINAL ASSEMBLY
 ![expo final 1 (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/7e1e7dad-4fc7-4b08-b64d-5b4403b934de)
