@@ -78,7 +78,7 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 
 
 
-# ADAPTO
+# ADAPTOR
 R AND MOTOR SIZING
 mass=0.366 kg
 |------------|
