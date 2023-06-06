@@ -44,16 +44,16 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 6 | suction cup | off the shelf (OTS) component | 3 cm | 2 | -
 7 | display screen | off the shelf (OTS) component | 65*45cm | 1 | -
 8 | Micro servo motor - SG 90 | off the shelf (OTS) component | 5gm-cm 180 degrees | 1 | -
-9 | Micro controlller | off the shelf (OTS) component | Arduino Mega 2560 | 1 | -
+9 | Micro controller | off the shelf (OTS) component | Arduino Mega 2560 | 1 | -
 10 | Motor driver | off the shelf (OTS) component | Relay - double channel 5V | 2 | -
 11 | Jumper wires | off the shelf (OTS) component | M-M | 20 | -
 12 | Jumper wires | off the shelf (OTS) component | M-F | 20 | -
 13 | ball bearings | off the shelf (OTS) component |   | 1 | -
-14 | pen movemet arm | acrylic sheet | 20x30x20 cm | 1 | laser cutting
+14 | pen movement arm | acrylic sheet | 20x30x20 cm | 1 | laser cutting
 15 | NEMA 17 stepper motor | off the shelf (OTS) component |   | 2 | -
 16 | servo motor MG995 | off the shelf (OTS) component |   | 1 | -
 17 | nuts and bolts | off the shelf(OTS)component |   |   | -
-18 | fevicol,fevikwick,fevibond | off the shelf(OTS)component |   |   | -
+18 |  fevicol , fevikwick, fevibond | off the shelf(OTS)component |   |   | -
 19 | L-clamps | off the shelf(OTS)component |   |   | -
 
 <!--EndFragment-->
@@ -74,6 +74,30 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 # FLOWCHART
 
 # ADAPTOR AND MOTOR SIZING
+mass=0.366 kg
+|------------|
+g=9.8 m/s^2 (in si unit)
+coefficient of friction=0.85
+Force=2.79 N
+radius of suction cup=1.5 cm
+Torque=F*r where F=force acting on the body r=radius of suction cup
+Torque=10.04(N cm)=1.014(kg cm)
+
+Hence we require a stepper motor of rpm=
+
+
+Battery Sizing
+|Sl.no| Component      | Qty | operating voltage | Operating current | Total current |
+|-----|----------------|-----|-------------------|-------------------|---------------|
+|1    |   Stepper motor|1    | 12V                |     400ma        |    400ma      |
+
+Factor of safety=1.2
+
+
+
+
+
+
 
 
 
