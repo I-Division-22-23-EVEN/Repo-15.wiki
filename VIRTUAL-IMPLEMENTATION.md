@@ -79,14 +79,14 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 
 
 # ADAPTOR AND MOTOR SIZING
-mass=0.366 kg
+mass=0.038 kg
 |------------|
 g=9.8 m/s^2 (in si unit)
 coefficient of friction=0.85
-Force=2.79 N
+Force=0.3225N
 radius of suction cup=1.5 cm
 Torque=F*r where F=force acting on the body r=radius of suction cup
-Torque=10.04(N cm)=1.014(kg cm)
+Torque=0.4837(N cm)=0.4837(kg cm)
 
 Hence we require a stepper motor of rpm=
 
