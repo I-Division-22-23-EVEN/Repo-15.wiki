@@ -80,7 +80,6 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 
 # ADAPTOR AND MOTOR SIZING
 mass=0.038716 kg
-|------------|
 g=9.8 m/s^2 (in si unit)
 coefficient of friction=0.85
 Force=0.3225N
