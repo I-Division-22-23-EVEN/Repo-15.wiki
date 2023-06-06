@@ -72,7 +72,8 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ### pen mechanism circuit
 ![pen c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/04f1a847-5248-435d-a27c-74a71f4177da)
 ### ball rotation circuit 
-![ball c](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/85611d07-bd5a-4b05-aa15-89329d11c95c)
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/389984c8-8e09-4ce3-a5e1-15a50affd5cd)
+
 ### interactive mechanism
 ![jjjj (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/b2f23597-21e2-4248-8890-cba2edfe59a0)
 
