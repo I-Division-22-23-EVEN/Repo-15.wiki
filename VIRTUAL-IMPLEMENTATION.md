@@ -75,7 +75,10 @@ Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | F
 ![ppp (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/d435a25d-0fe3-42d7-920f-9b87ecb9b09f)
 
 # FLOWCHART
+## Indication System
 ![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/91271363-ac0e-4d1b-8f82-0ae3682950d5)
+## Pen Movement System
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/4470ed6b-be7a-4eca-a569-527d83ff55f2)
 
 
 
