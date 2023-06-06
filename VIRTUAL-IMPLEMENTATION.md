@@ -109,7 +109,7 @@ radius of cylinder=1.5cm
 radius of inner cylinder=1.2
 height of cylinder=2cm
 Torque=F*r where F=force acting on the body r=radius of suction cup and radius of cylinder
-Torque=0.04837(Nm)=0.1396(kg-cm)
+Torque=0.0128(Nm)=0.1396(kg-cm)
 
 Hence we require a stepper motor of rpm=
 
