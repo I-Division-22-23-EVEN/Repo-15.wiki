@@ -21,6 +21,9 @@
 
 
 ### CLAMP
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131145476/e574145a-bdd0-449b-b143-bb0cdd52c5b7)
+
+
 
 ### BALL ROTATION MECHANISM
 ![fd (2)](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/3c37610f-0c33-4d97-915d-3a6293343877)
