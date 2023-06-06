@@ -45,24 +45,24 @@
 
 Sl. No. | Part Name / drawing | Name of the Consumable | Specification | Qty | Fabrication process if needed
 -- | -- | -- | -- | -- | --
-1 | base | foam sheet | 30x15x15 | 1 | cutting
-2 | pen mechanism stand | aluminum square pipe | 30x0.8x0.8 cm | 1 | drilling
-3 | clamp support | Nylon rods | 30X2X1 cm | 1 | Cutting
-4 | clamp outer mechanism | hollow nylon rods | 30X2X1 cm | 1 | Laser cutting
-5 | clamp gear | off the shelf (OTS) component | 25mm-7cm | 1 | -
-6 | suction cup | off the shelf (OTS) component | 3 cm | 2 | -
-7 | display screen | off the shelf (OTS) component | 65*45cm | 1 | -
+1 | base | foam sheet | 300x150x150 mm | 1 | cutting
+2 | pen mechanism stand | aluminum square pipe | 300x8x8 mm | 1 | drilling
+3 | clamp support | Nylon rods | 300X20X10 mm | 1 | Cutting
+4 | clamp outer mechanism | hollow nylon rods | 300X20X10 mm | 1 | Laser cutting
+5 | clamp gear | off the shelf (OTS) component | 25mm-70mm | 1 | -
+6 | suction cup | off the shelf (OTS) component | 30 mm | 2 | -
+7 | display screen | off the shelf (OTS) component | 650*450 mm | 1 | -
 8 | Micro servo motor - SG 90 | off the shelf (OTS) component | 5gm-cm 180 degrees | 2 | -
 9 | Micro controller | off the shelf (OTS) component | Arduino Mega 2560 | 1 | -
 10 | Motor driver | off the shelf (OTS) component | Relay - double channel 5V | 2 | -
 11 | Jumper wires | off the shelf (OTS) component | M-M | 20 | -
 12 | Jumper wires | off the shelf (OTS) component | M-F | 20 | -
 13 | ball bearings | off the shelf (OTS) component | 31mm-20mm  | 1 | -
-14 | pen movement arm | acrylic sheet | 20x30x20 cm | 1 | laser cutting
+14 | pen movement arm | acrylic sheet | 200x300x200 mm | 1 | laser cutting
 15 | 28byj-48 Stepper MOTOR | off the shelf (OTS) component |   | 2 | -
 17 | nuts and bolts | off the shelf(OTS)component |   |   | -
 18 |  fevicol , fevikwick, fevibond | off the shelf(OTS)component |   |   | -
-19 | L-clamps | off the shelf(OTS)component | 1cm-2cm  |   | -
+19 | L-clamps | off the shelf(OTS)component | 10 mm-20 mm  |   | -
 
 <!--EndFragment-->
 </body>
