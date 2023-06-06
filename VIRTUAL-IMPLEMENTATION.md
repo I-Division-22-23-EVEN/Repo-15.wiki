@@ -144,7 +144,7 @@ Battery Sizing
 | MOTOR 3|
 |--------|
 volume=16.137 cm^3
-mass= 72.167g
+mass= 71.167g
 g=9.8 m/s^2 (in si unit)
 Force=0.7072 N
 radius of mechanism=9.5 cm
@@ -161,12 +161,12 @@ Battery Sizing
 | MOTOR 4|
 |----------|
 volume=19.737 cm^3
-mass= 85.415g
+mass= 74.7215g
 g=9.8 m/s^2 (in si unit)
-Force=0.8371 N
-radius of mechanism=13.64 cm
+Force=0.7323 N
+radius of mechanism=9.55.64 cm
 Torque=F*r*1.5 where F=force acting on the body r=radius
-Torque=0.171(N m)=1.88(kg cm)
+Torque=0.104(N m)=1.151(kg cm)
 
 Hence we require a servo motor of 
 
