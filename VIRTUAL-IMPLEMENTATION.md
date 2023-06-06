@@ -199,14 +199,16 @@ Factor of safety = 1.2.
 
 Total current consumption(with factor of safety)= 0.888A
 
-for 5V=1A adapter required
+for 5V,1A adapter required
 
 
 Total current consumption by 5V adapter = 300mA= 0.3A
 
 Total current consumption(with factor of safety)= 0.36A
 
-Therefore we require an adapter of 12V, 1 A specification 
+for 12V,1A adapter required
+
+Therefore we require an adapter of 12V, 1 A and 5V,1A specification 
 
 
 
