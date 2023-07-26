@@ -82,3 +82,9 @@ Rivets have unit embodied energy of around 40-50 MJ/kg way less than aluminium.
 rivets :
 
 ![Uploading 223372126-3b3113b6-d69c-4cbe-904d-93671e485331.jpg…]()
+## ALTERNATIVES CALCULATION TABLE
+
+![image](https://github.com/I-Division-22-23-EVEN/Repo-15/assets/131141496/a7b73f87-9649-4724-a814-691932cfce73)
+
+Here total Embodied energy is calculated to be 128.88 MJ/kg
+
